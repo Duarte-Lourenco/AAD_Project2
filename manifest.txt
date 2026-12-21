@@ -1,0 +1,13 @@
+manifest.txt                       this file
+makefile                           build, simulation, regression test and archive targets (see the comments at the top)
+cksum_1_bit_at_a_time.c            reference C code, 1 bit at a time (unchanged; generates tb_N.vhd)
+cksum_8_bits_at_a_time.c           reference C code, 8 bits at a time (now also generates the self-checking tb8_N.vhd)
+gen_crc32_vhdl.c                   derives the ROM contents and the xor equations from the CRC polynomial
+crc32_1_bit_at_a_time.vhd          circuit 1: one bit per clock cycle (32 D flip-flops + 14 xor gates)
+crc32_8_bits_at_a_time.vhd         circuit 2: one byte per clock cycle, with a 256x32 ROM
+crc32_8_bits_at_a_time_no_rom.vhd  circuit 3: one byte per clock cycle, ROM replaced by 82 xor gates
+table_tb.vhd                       exhaustive testbench: ROM versus xor gates, all 256 addresses
+run_tests.sh                       regression test: many files, all implementations, compared with cksum
+test_file_empty                    test file with 0 bytes
+test_file_one_byte                 test file with 1 byte (0x30)
+presentation.pdf                   the presentation

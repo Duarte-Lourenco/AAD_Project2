@@ -1,0 +1,14 @@
+v 4
+file . "crc32_8_bits_at_a_time.vhd" "806d47e7bd95daa67e31aa702b69fcd88f4a76be" "20261221171802.326":
+  entity crc32_rom at 24( 1118) + 0 on 11;
+  architecture behavioral of crc32_rom at 38( 1541) + 0 on 12;
+  entity crc32_8_bits_at_a_time at 81( 5129) + 0 on 13;
+  architecture behavioral of crc32_8_bits_at_a_time at 96( 5603) + 0 on 14;
+file . "crc32_8_bits_at_a_time_no_rom.vhd" "009f6292804d5af67641b2c0d1fb0cef97db3cb0" "20261221171802.326":
+  entity crc32_xor_table at 36( 2022) + 0 on 15;
+  architecture behavioral of crc32_xor_table at 48( 2285) + 0 on 16;
+  entity crc32_8_bits_at_a_time_no_rom at 87( 3792) + 0 on 17;
+  architecture behavioral of crc32_8_bits_at_a_time_no_rom at 102( 4354) + 0 on 18;
+file . "table_tb.vhd" "d5a28234de77fe1663aa69f701b5915ddb127293" "20261221171802.326":
+  entity table_tb at 11( 446) + 0 on 19;
+  architecture stimulus of table_tb at 19( 570) + 0 on 20;

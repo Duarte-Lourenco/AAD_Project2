@@ -1,0 +1,140 @@
+$date
+  Mon Dec 21 17:18:02 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module env $end
+$upscope $end
+$scope module crc8_tb $end
+$var reg 1 ! s_clock $end
+$var reg 1 " s_reset $end
+$var reg 1 # s_enable $end
+$var reg 8 $ s_new_byte[7:0] $end
+$var reg 32 % s_crc32[31:0] $end
+$scope module uut_without_rom $end
+$scope module uut $end
+$var reg 1 & clock $end
+$var reg 1 ' reset $end
+$var reg 1 ( enable $end
+$var reg 8 ) new_byte[7:0] $end
+$var reg 32 * crc32[31:0] $end
+$var reg 32 + s[31:0] $end
+$var reg 32 , s_next[31:0] $end
+$var reg 8 - index[7:0] $end
+$var reg 32 . table_data[31:0] $end
+$scope module table $end
+$var reg 8 / address[7:0] $end
+$var reg 32 0 data[31:0] $end
+$var reg 8 1 a[7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+1"
+0#
+bUUUUUUUU $
+b11111111111111111111111111111111 %
+0&
+1'
+0(
+bUUUUUUUU )
+b11111111111111111111111111111111 *
+b00000000000000000000000000000000 +
+bUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU ,
+bUUUUUUUU -
+bUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU .
+bUUUUUUUU /
+bUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU 0
+bUUUUUUUU 1
+#50000
+1!
+1&
+#100000
+0!
+0&
+#125000
+0"
+1#
+b00110000 $
+0'
+1(
+b00110000 )
+b11010100001100100110110110010000 ,
+b00110000 -
+b11010100001100100110110110010000 .
+b00110000 /
+b11010100001100100110110110010000 0
+b00110000 1
+#150000
+1!
+b00101011110011011001001001101111 %
+1&
+b00101011110011011001001001101111 *
+b11010100001100100110110110010000 +
+b11100100110000001100000010100101 ,
+b11100100 -
+b11010110101011010101000010100101 .
+b11100100 /
+b11010110101011010101000010100101 0
+b11100100 1
+#200000
+0!
+0&
+#225000
+b00000001 $
+b00000001 )
+b00110100001100111011000010000010 ,
+b11010101 -
+b00000110010111100010000010000010 .
+b11010101 /
+b00000110010111100010000010000010 0
+b11010101 1
+#250000
+1!
+b11001011110011000100111101111101 %
+1&
+b11001011110011000100111101111101 *
+b00110100001100111011000010000010 +
+b11110000010001111000010011111011 ,
+b00110101 -
+b11000011111101110000011011111011 .
+b00110101 /
+b11000011111101110000011011111011 0
+b00110101 1
+#300000
+0!
+0&
+#325000
+0#
+b00000000 $
+0(
+b00000000 )
+b11110100100001101001100101001100 ,
+b00110100 -
+b11000111001101100001101101001100 .
+b00110100 /
+b11000111001101100001101101001100 0
+b00110100 1
+#350000
+1!
+1&
+#400000
+0!
+0&
+#425000
+#450000
+1!
+1&
